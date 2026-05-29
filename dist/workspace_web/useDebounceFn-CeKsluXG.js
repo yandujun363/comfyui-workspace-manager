@@ -1,0 +1,1 @@
+import{V as u}from"./input.js";function a(r,c){const e=u.useRef(0),t=u.useCallback(()=>{e.current!==null&&(clearTimeout(e.current),e.current=0)},[]),n=u.useCallback((...o)=>{t(),e.current=setTimeout(()=>r(...o),c)},[r,c,t]);return u.useEffect(()=>()=>{t()},[]),[n,t]}export{a as u};
